@@ -1,0 +1,48 @@
+/* REFINED CSS WITH DARK MODE */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Hero remains the same */
+.hero-bg {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f766e 100%);
+}
+
+/* Cards */
+.experience-card, .research-card {
+    transition: all 0.4s ease;
+}
+
+.dark .experience-card, 
+.dark .research-card {
+    background-color: #1f2937;
+    border-color: #374151;
+}
+
+.experience-card:hover, .research-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+}
+
+/* Skill Pills */
+.skill-pill {
+    background: #f1f5f9;
+    color: #0f766e;
+    padding: 14px 24px;
+    border-radius: 9999px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.dark .skill-pill {
+    background: #374151;
+    color: #5eead4;
+}
+
+/* Contact Form */
+#contact-form input, #contact-form textarea {
+    transition: all 0.3s ease;
+}
